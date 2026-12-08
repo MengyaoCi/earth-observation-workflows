@@ -1,0 +1,20 @@
+[
+  {
+    "file": "research/r/island_geodetector_legacy.R",
+    "source_name": "dilitanceqi_HAI-EQIguanxi1103-advanced.R",
+    "source_sha256": "085cae65aa10e6e690d3664381141da8995140d044c3709bd4100ed38661171d",
+    "changes": "Private paths removed; environment-variable input added; analysis unchanged."
+  },
+  {
+    "file": "gee/island_rf_baseline.js",
+    "source_name": "islands2025_rf90.js",
+    "source_sha256": "321801c7b906db284cac6426335a57860393e6b179fe1e4e88d8f5e7d0750652",
+    "changes": "Private Earth Engine asset IDs replaced with user-configured placeholders; explanatory header added."
+  },
+  {
+    "file": "gee/island_label_transfer.js",
+    "source_name": "islands2025_clcd_trial.js",
+    "source_sha256": "421cdaf96ade25354ee547d5badda2914372470ff5a6ac465f3dfbf71a1ede8e",
+    "changes": "Private Earth Engine asset IDs replaced with user-configured placeholders; explanatory header added."
+  }
+]
