@@ -1,0 +1,6 @@
+[a,R]=geotiffread('data/LOCAL_PATH_01/'); %先导入投影信息
+info=geotiffinfo('data/LOCAL_PATH_02/');%先导入投影信息
+data=importdata('data/LOCAL_PATH_03/'); 
+sen_value=importdata('data/LOCAL_PATH_04/');
+sen_value(abs(data)<1.96)=NaN; %MK结果值高于1.96则认为通过了显著性95%
+geotiffwrite('data/LOCAL_PATH_05/',sen_value,R,'GeoKeyDirectoryTag',info.GeoTIFFTags.GeoKeyDirectoryTag);%注意修改路径

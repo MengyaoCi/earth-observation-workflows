@@ -1,0 +1,49 @@
+% @author yinlichang3064@163.com
+clear
+[a,R]=geotiffread('data/LOCAL_PATH_01/'); %先导入投影信息
+info=geotiffinfo('data/LOCAL_PATH_02/');%先导入投影信息
+[m,n]=size(a);
+cd=21;       %21年，时间跨度  
+datasum=zeros(m*n,cd)+NaN; 
+p=1;
+for year=2000:2020      %起始年份
+     filename=['data/LOCAL_PATH_03/',int2str(year),'.tif'];
+    data=importdata(filename);
+    data=reshape(data,m*n,1);
+    datasum(:,p)=data;         %
+    p=p+1;
+end
+sresult=zeros(m,n)+NaN;
+
+for i=1:size(datasum,1)        %
+    data=datasum(i,:);
+    if min(data)>0       % 有效格点判定，我这里有效值在0以上
+        sgnsum=[];  
+        for k=2:cd
+            for j=1:(k-1)
+                sgn=data(k)-data(j);
+                if sgn>0
+                    sgn=1;
+                else
+                    if sgn<0
+                        sgn=-1;
+                    else
+                        sgn=0;
+                    end
+                end
+                sgnsum=[sgnsum;sgn];
+            end
+        end  
+        add=sum(sgnsum);
+        sresult(i)=add; 
+    end
+end
+vars=cd*(cd-1)*(2*cd+5)/18;
+zc=zeros(m,n)+NaN;
+sy=find(sresult==0);
+zc(sy)=0;
+sy=find(sresult>0);
+zc(sy)=(sresult(sy)-1)./sqrt(vars);
+sy=find(sresult<0);
+zc(sy)=(sresult(sy)+1)./sqrt(vars);
+geotiffwrite('data/LOCAL_PATH_04/',zc,R,'GeoKeyDirectoryTag',info.GeoTIFFTags.GeoKeyDirectoryTag); %注意修改路径

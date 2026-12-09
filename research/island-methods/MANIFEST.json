@@ -1,0 +1,442 @@
+[
+  {
+    "file": "method_01.m",
+    "source_relative_path": "chatgpt/a30figuresandexcel_duoxiangshi.m",
+    "original_sha256": "53a3642a522fb2b13828d86e12d109fa4824abedef801a1a08271ee89757ce79",
+    "published_sha256": "2030d85e74e4b6f93b3b70442e06d3b16775c4e86729af6521e80c36aa6312e7",
+    "path_replacements": 1,
+    "provenance": "AI-assisted folder (original label: chatgpt)"
+  },
+  {
+    "file": "method_02.m",
+    "source_relative_path": "chatgpt/a30figuresandexcel_xianxinghuigui.m",
+    "original_sha256": "e78f9daed80f08b6a748bc56839098b257208d8d44e12375f80c0f8e6cc939e3",
+    "published_sha256": "d5ea3372ea37fba327a5c7e2598cd3c44e60e9e24565a61e1c1ffaf5d7b81c0f",
+    "path_replacements": 1,
+    "provenance": "AI-assisted folder (original label: chatgpt)"
+  },
+  {
+    "file": "method_03.m",
+    "source_relative_path": "chatgpt/figure1.m",
+    "original_sha256": "5b7343edbf290c01c19ee27d5250ae45b84d312736af266e9d1f689529b318fc",
+    "published_sha256": "310ce25fcc44e18fdc711e0feb19cc25d6923e2e0dea6bd795b8005e471febc1",
+    "path_replacements": 1,
+    "provenance": "AI-assisted folder (original label: chatgpt)"
+  },
+  {
+    "file": "method_04.m",
+    "source_relative_path": "chatgpt/figure1_30figures.m",
+    "original_sha256": "32d8e845ce0fb4739cf1cf0e62df00bc83c80f75064783b9aefaf5670011e272",
+    "published_sha256": "443aaa7cb0342a6f9bb91a03562f43e56ecab4cbba0ce5e50f19f446f56d9768",
+    "path_replacements": 1,
+    "provenance": "AI-assisted folder (original label: chatgpt)"
+  },
+  {
+    "file": "method_05.R",
+    "source_relative_path": "chatgpt/计算excel中的折线图.R",
+    "original_sha256": "6e8668ada037a9ffaa61ca440ed7306df9280f02fc841330781f19ee26d5577f",
+    "published_sha256": "b5a1566c8af13245dab3159cd7124c02afa9d3b01da44ef4ba3826b327c18b4e",
+    "path_replacements": 1,
+    "provenance": "AI-assisted folder (original label: chatgpt)"
+  },
+  {
+    "file": "method_06.R",
+    "source_relative_path": "relitu.R",
+    "original_sha256": "2ee67b0c6eb08960fcf7b4460d0935e9060a64ad4665514f7a8ba512d0b41759",
+    "published_sha256": "da7cba5a783151e723bbca0d32fea28cef23c866b8e7d4862f0ce70a37c3de14",
+    "path_replacements": 1,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_07.m",
+    "source_relative_path": "sen+mk（曾珂师姐）/de.m",
+    "original_sha256": "29f2de5bfda15b3d7f0fa3e36c59bc8441179faae5ad9041ba798b870c7991bb",
+    "published_sha256": "eaa473d0063c8cc776e6852292281cf9299ca97c1a5b2330479b387387a08f4f",
+    "path_replacements": 8,
+    "provenance": "Shared via Zengke; preserve source author annotations; not claimed as sole-authored"
+  },
+  {
+    "file": "method_08.txt",
+    "source_relative_path": "sen+mk（曾珂师姐）/zk_MK+sen.txt",
+    "original_sha256": "e6d710d1ea4bd9dd3b23e038091d701f80852436974937411cf2ed5f8b43b748",
+    "published_sha256": "a657c3ed97cc12fdcbd484860de1023def762786cf3ea5ad54ab1a64a9f82ad9",
+    "path_replacements": 5,
+    "provenance": "Shared via Zengke; preserve source author annotations; not claimed as sole-authored"
+  },
+  {
+    "file": "method_09.txt",
+    "source_relative_path": "sen+mk（曾珂师姐）/zk_MK.txt",
+    "original_sha256": "1aeafbef19c84302220ff11c5633db63eb61a89a7ccaeb102fad9d8cdc0bd8c3",
+    "published_sha256": "68086ee839826ba9d77ca0141a1ac544dd19f7ea04b7968e75d1197b05aacb9d",
+    "path_replacements": 4,
+    "provenance": "Shared via Zengke; preserve source author annotations; not claimed as sole-authored"
+  },
+  {
+    "file": "method_10.txt",
+    "source_relative_path": "sen+mk（曾珂师姐）/zk_sen.txt",
+    "original_sha256": "b56719c54da2dcde769834386013b3401e275caa49f44e9837c732c98f9185d9",
+    "published_sha256": "0e2e2c48e3e5a1b44cf3227f1de14b3141e4cdc6e4f60d8e0e3eb656eb9920e7",
+    "path_replacements": 4,
+    "provenance": "Shared via Zengke; preserve source author annotations; not claimed as sole-authored"
+  },
+  {
+    "file": "method_11.R",
+    "source_relative_path": "分段线性回归.R",
+    "original_sha256": "53b20b4679804ec9cf6d1f882694beeb956ce281d4b066f15bf022a2178ee226",
+    "published_sha256": "53b20b4679804ec9cf6d1f882694beeb956ce281d4b066f15bf022a2178ee226",
+    "path_replacements": 0,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_12.R",
+    "source_relative_path": "分段线性回归/分段曲线回归-test.R",
+    "original_sha256": "78d56f428c85d50dfdc0c9faca9b8af8d3e5c2a62a279535d0fac27a90ba0b80",
+    "published_sha256": "966a51c9cfe1053e16cecb67c4da5b7924d8f6b9f20e3752839906db1c3dae76",
+    "path_replacements": 1,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_13.R",
+    "source_relative_path": "分段线性回归/分段曲线回归.R",
+    "original_sha256": "14243ea13a9ece3058e3ae0002e3f1bd847305fd4fbfc974ebb8c8f4164e66ed",
+    "published_sha256": "96bc8d440f5f4bd05f2f817360ce693b51a59b926376e0ddf753858be3efcd05",
+    "path_replacements": 1,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_14.R",
+    "source_relative_path": "分段线性回归/分段线性回归.R",
+    "original_sha256": "42651ac130f1f7502516de90124bdee3945111095e278f3fafd949a15cf4620f",
+    "published_sha256": "98a7034ecf4333be56905f7893a9131ad139c9caa9c89ead845b32164068e928",
+    "path_replacements": 1,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_15.R",
+    "source_relative_path": "地理探测器/dilitanceqi_islands_HAI-EQIguanxi.R",
+    "original_sha256": "b2dd7eb653e23ff65f2f7b9af4ab7731e9917581d1b7dbdb25f8b69c6e0e82c1",
+    "published_sha256": "03ccd4f55426d446b18cd49c4e71b2560d564dbd35449752d213610da7ce4668",
+    "path_replacements": 1,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_16.R",
+    "source_relative_path": "地理探测器/geodetector.R",
+    "original_sha256": "3b52ba62a185e9e5bb7b7a31a144e85b8f82785df14cdcc3179e0a01279ce199",
+    "published_sha256": "4a2ce1908edcbee683e3d1e8761af6a5d50c7fac848f41ed606d28f7fac094fe",
+    "path_replacements": 2,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_17.R",
+    "source_relative_path": "地理探测器/geodetector8.14.R",
+    "original_sha256": "a74d85ce8d4b4fe77b505820eb1dcd2cfc6bd2db0ff70d8ec2de04f3fa74c713",
+    "published_sha256": "445362e4965c87c758533b47d852caafb7b7275e7ce7d695f21aa77b5335ab91",
+    "path_replacements": 2,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_18.R",
+    "source_relative_path": "地理探测器/geodetector8.24.R",
+    "original_sha256": "5c03158150bee80d55eeadfb68563c09e0d2dde303e521fcd05e56c6b97c7625",
+    "published_sha256": "0d73954f72cf86aff7fc223bccac7484a5eb0a8596d4c186b933538f8a789395",
+    "path_replacements": 2,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_19.m",
+    "source_relative_path": "地理探测器/lisanhua_yiguiyihua.m",
+    "original_sha256": "76330241e0578e41696469f7ad5917d297359d39db059e1dfced8a360d53b6a0",
+    "published_sha256": "6f83dc3d37d5db11eded43199b4c0a407071618fc4d84f8b7591da24164b6cbd",
+    "path_replacements": 2,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_20.m",
+    "source_relative_path": "地理探测器/matlab_split_210excel.m",
+    "original_sha256": "20eb8743ea6b8414e6e762f93d038d012f921d8a1e8085303d28319c12027ff6",
+    "published_sha256": "10de82a352d2ef94da45d339d6e677faa14826a537983bed46d33971842ed591",
+    "path_replacements": 2,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_21.R",
+    "source_relative_path": "地理探测器重新整理-最新/dilitanceqi_HAI-EQIguanxi1030.R",
+    "original_sha256": "53192f97b1c3a1b5d4e69384a56e55115ec8acb7c52303ae8331c930c48702b3",
+    "published_sha256": "a6b1bb7f18718e92809bd61dcdd1f57c6d53f5346563cd138e60aeaaaa7272d7",
+    "path_replacements": 1,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_22.R",
+    "source_relative_path": "地理探测器重新整理-最新/dilitanceqi_HAI-EQIguanxi1103-advanced.R",
+    "original_sha256": "085cae65aa10e6e690d3664381141da8995140d044c3709bd4100ed38661171d",
+    "published_sha256": "36ee0c3ecb5b8f3746c8b0599f5d489c51da9257aa8185e0ee17864d75eb2a43",
+    "path_replacements": 2,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_23.m",
+    "source_relative_path": "地理探测器重新整理-最新/guiyihua.m",
+    "original_sha256": "3b89036d357f0897a2ba636d17e6466e9e49cb44e336fcb47424522a2ac67cd6",
+    "published_sha256": "0c49659552de6bed1e20df4cde13f030f8d89553d859d22a3a383c4e44be1780",
+    "path_replacements": 2,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_24.m",
+    "source_relative_path": "地理探测器重新整理-最新/lisanhua_yiguiyihuahou.m",
+    "original_sha256": "1da9497060d4397f7cc96b0517f32616de3dfe55b8d7f517f0359c1dfe0a256a",
+    "published_sha256": "0ce710426cee25852afe3eeb8c5c73a69522926db21261d00f20bc6fde52c3ab",
+    "path_replacements": 2,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_25.m",
+    "source_relative_path": "地理探测器重新整理-最新/matlab_split_5csv.m",
+    "original_sha256": "4925322e3e9fe97b83af28a0ff68ec94468e9d144bd2efa9f07aef8c60d74af1",
+    "published_sha256": "db75bab0277dcbb8a463a9501dcc016c41472d28fc858c9d920c5ddf51b98963",
+    "path_replacements": 4,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_26.m",
+    "source_relative_path": "地理探测器重新整理-最新/nangui0.m",
+    "original_sha256": "c173dfdf2eaa4b26361b98db2e73c61fbe2b423b453c52208884be10386b2b0f",
+    "published_sha256": "572061b285cc6797008e85775d8912a1515bff13c5ca0a3f90c5c6ca873f0dc2",
+    "path_replacements": 1,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_27.R",
+    "source_relative_path": "地理探测器重新整理-最新/relitu2.R",
+    "original_sha256": "2ee67b0c6eb08960fcf7b4460d0935e9060a64ad4665514f7a8ba512d0b41759",
+    "published_sha256": "da7cba5a783151e723bbca0d32fea28cef23c866b8e7d4862f0ce70a37c3de14",
+    "path_replacements": 1,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_28.r",
+    "source_relative_path": "多元线性回归.r",
+    "original_sha256": "b9de99d27b71724d8be3da3852ba01ed479c845d06db1ea75fa5059ddfe653ea",
+    "published_sha256": "65510b785ed42f7c96388d1a064acecd394f60853dd136b25046a28f94708a4c",
+    "path_replacements": 4,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_29.m",
+    "source_relative_path": "批量hdf转tif/untitled.m",
+    "original_sha256": "461aec406e8bc1ce9029f912e7211d6c050070c358a1b14018f858357583f2ca",
+    "published_sha256": "feb304a2265760017f293911be4ada727324175650a5f461b97dd00b7fa4dc9e",
+    "path_replacements": 2,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_30.m",
+    "source_relative_path": "批量weighted sum/weightedsum.m",
+    "original_sha256": "b7deaee6349869f59a3ad5444ab6d4560e0c064d3a25c0ae6a3e0da2ed0e2071",
+    "published_sha256": "be443088349e5e6a80d6eb64426c2337fd6dfb6085a84fa15576bcba544732ee",
+    "path_replacements": 12,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_31.m",
+    "source_relative_path": "批量归一化tif/fanguiyihua.m",
+    "original_sha256": "9b03204714532737200bc1a7cddf2ead9029fca9a78c2665df93f684d3627a0e",
+    "published_sha256": "9c468fcf1db0a326b2f4d7b48c5d66fb46c4775f8b35405c597c86e49bd321aa",
+    "path_replacements": 2,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_32.m",
+    "source_relative_path": "批量归一化tif/guiyihua.m",
+    "original_sha256": "73c624d3761a4ac83a4b45ee8b9af18db8e4a33c897f2224a9bdb1eb091c94bf",
+    "published_sha256": "3e61194492920e22fc211e1bd17196055c102fd2f0e24dad73a1c7870c5203c9",
+    "path_replacements": 2,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_33.m",
+    "source_relative_path": "批量统计tif的最大值、最小值和均值并画图/stastics.m",
+    "original_sha256": "8438f580a5317002349bb28a53bf104fed505b31f0c1049dfabb91368960bfa4",
+    "published_sha256": "5f250aa30a409cc654878260cba59069676b12179bd95f49d33ae45945ecc9ad",
+    "path_replacements": 2,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_34.m",
+    "source_relative_path": "批量统计tif的最大值、最小值和均值并画图/stastics2.m",
+    "original_sha256": "e8604e588917417f3cc47c2e711f792180ed06153d2761970cd0093473f2ceb4",
+    "published_sha256": "eb0a4af11d9e58789148e1d98b1b2c6df65ce62f3cb967676a70b2cf65f40e06",
+    "path_replacements": 1,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_35.m",
+    "source_relative_path": "求隔离度/gelidu.m",
+    "original_sha256": "8bbedb9026dd470168f5e36bcfb968973bdc6eb446328fa6428e9b62978decb2",
+    "published_sha256": "d2f247a219583f21df050d9f4dff696ebe744cebd7473fd40c6f15bf9088aa5f",
+    "path_replacements": 3,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_36.R",
+    "source_relative_path": "热力图/relitu.R",
+    "original_sha256": "72eff1b631fb55096fdff4a22613b51d29c90a20afd17caf0ad9ccc22a5f54dc",
+    "published_sha256": "c3be8c562934f3e2b1a5313d2644c1c6c6568b2e36db2f8a8f416204be137dac",
+    "path_replacements": 2,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_37.R",
+    "source_relative_path": "计算excel中的折线图.R",
+    "original_sha256": "6e8668ada037a9ffaa61ca440ed7306df9280f02fc841330781f19ee26d5577f",
+    "published_sha256": "b5a1566c8af13245dab3159cd7124c02afa9d3b01da44ef4ba3826b327c18b4e",
+    "path_replacements": 1,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_38.m",
+    "source_relative_path": "计算各栅格到市中心的距离m/shizhongxin.m",
+    "original_sha256": "b03bb99e7628d96861dc6ed439f271484f24732b05f7597057f0d2043164e2be",
+    "published_sha256": "8af0c95e6ace1f5e5bdab650d53fbbbfbb0f58ccfc81596ad91e2f41423db173",
+    "path_replacements": 4,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_39.m",
+    "source_relative_path": "计算各栅格到市中心的距离m/shizhongxin2.m",
+    "original_sha256": "a9d11d6c77a89164172746113d7f96812ebcc0c9d295150b2090de89a2b7244d",
+    "published_sha256": "d70f7e29bb9375d2b7be32f137baa38e1ae7194f485f83ce63a512809de89b93",
+    "path_replacements": 4,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_40.sh",
+    "source_relative_path": "计算各栅格到市中心的距离m/shizhongxin2.sh",
+    "original_sha256": "cb71ddca7b9386110e40d57b7a62989cdaa0af88de70d7e44e68ab0d768d58b3",
+    "published_sha256": "0156973be89770f02a44e02c910560a07089d902a10869d03ae84f0796053c9f",
+    "path_replacements": 1,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_41.sh",
+    "source_relative_path": "计算各栅格到市中心的距离m/shizhongxinsh.sh",
+    "original_sha256": "224a4d4a3640cc83fa353e96e5d4118858db3416b24ae847e5d0fea4206ece15",
+    "published_sha256": "57cc4a4cc68a21ff6a199922d4e24679ab68bab09a2b7ae50faa07299998cb8d",
+    "path_replacements": 1,
+    "provenance": "Historical research script; authorship not independently verified"
+  },
+  {
+    "file": "method_42.R",
+    "source_relative_path": "过程趋势（朱泓恺师兄）/HAI和EQI的.R",
+    "original_sha256": "2d218b826a7bcfd7e26aad9d0c95df3cb44fc23838dc52e6f0a3057a035c685a",
+    "published_sha256": "cee5541b8ebbfe9dad0ec0bfd58deef80133f5ca0d73df17d170325f707b30a7",
+    "path_replacements": 1,
+    "provenance": "Shared via Hongkai Zhu; not claimed as sole-authored"
+  },
+  {
+    "file": "method_43.R",
+    "source_relative_path": "过程趋势（朱泓恺师兄）/HAI和EQI的2.R",
+    "original_sha256": "5da837adb3fb0eb821caa94e1296b2518b3324252760e8c593b4f8d39394cd40",
+    "published_sha256": "8361b9d1a7d32fd9479e6ea3079f1f1442bcd40c9206f0fa349c8d26dfeaaf57",
+    "path_replacements": 2,
+    "provenance": "Shared via Hongkai Zhu; not claimed as sole-authored"
+  },
+  {
+    "file": "method_44.r",
+    "source_relative_path": "过程趋势（朱泓恺师兄）/bent_cable_sml-csv.r",
+    "original_sha256": "62e4b84d9a394576e1bb754d0710bffae8688ade9227c155a79cee071a5da5f6",
+    "published_sha256": "fcad641e30b41834474630a403ac46bffdd993e081efb678ff3113ad43c17ad0",
+    "path_replacements": 1,
+    "provenance": "Shared via Hongkai Zhu; not claimed as sole-authored"
+  },
+  {
+    "file": "method_45.r",
+    "source_relative_path": "过程趋势（朱泓恺师兄）/bent_cable_sml.r",
+    "original_sha256": "c5cf5fdb6d04a1f243de858316e304501ee1a5111db0d0c344c8057855ca3bc1",
+    "published_sha256": "e76789666234753b7f747622d5c1152b71302538a8d650558a16dbd3ba2fc24f",
+    "path_replacements": 1,
+    "provenance": "Shared via Hongkai Zhu; not claimed as sole-authored"
+  },
+  {
+    "file": "method_46.r",
+    "source_relative_path": "过程趋势（朱泓恺师兄）/bent_cable_v1.r",
+    "original_sha256": "cc707d4dde6fdb5153a5d3629ca940603007575a2b9282988283f76cb954b086",
+    "published_sha256": "4dd1a153a2702af314ecc1bf58fccbb8807aa0dbc4c43d66784616023ffa3158",
+    "path_replacements": 4,
+    "provenance": "Shared via Hongkai Zhu; not claimed as sole-authored"
+  },
+  {
+    "file": "method_47.r",
+    "source_relative_path": "过程趋势（朱泓恺师兄）/bent_cable_v1_new_.r",
+    "original_sha256": "7b0104800b39b8d358859ebdb2e13518767db383e798d8c1ff8c4f6a384f73db",
+    "published_sha256": "f65d4faad3974271a0a4cb42a71a3a1c3536aff0e96a4c5192586fcc02690585",
+    "path_replacements": 4,
+    "provenance": "Shared via Hongkai Zhu; not claimed as sole-authored"
+  },
+  {
+    "file": "method_48.r",
+    "source_relative_path": "过程趋势（朱泓恺师兄）/bent_cable_v1_new_linux.r",
+    "original_sha256": "d2400b2c87c8569e5e16145410319fa33cc3cc71fbe40086029b8191a30dd43d",
+    "published_sha256": "36985a081427affb14dc6aa28caef7522b90bae3b6a0c28684d4eae02b513979",
+    "path_replacements": 3,
+    "provenance": "Shared via Hongkai Zhu; not claimed as sole-authored"
+  },
+  {
+    "file": "method_49.r",
+    "source_relative_path": "过程趋势（朱泓恺师兄）/test_bent_cable_v1_new_linux.r",
+    "original_sha256": "6ff5ae6dba76a16861142a62b71520ff2f16030f86a3e5e485993e0cc40604b6",
+    "published_sha256": "b238691c277b41749727bc9e419dc6618ae43a6a5c0eed9e4a2a41a0f95eaae3",
+    "path_replacements": 4,
+    "provenance": "Shared via Hongkai Zhu; not claimed as sole-authored"
+  },
+  {
+    "file": "method_50.r",
+    "source_relative_path": "过程趋势（朱泓恺师兄）/test_bent_cable_v1_new_linux最终用这个.r",
+    "original_sha256": "0a0cf4edb9719d3e76174d5094902e61705fdc6ca206f6043563045147b58659",
+    "published_sha256": "b238691c277b41749727bc9e419dc6618ae43a6a5c0eed9e4a2a41a0f95eaae3",
+    "path_replacements": 4,
+    "provenance": "Shared via Hongkai Zhu; not claimed as sole-authored"
+  },
+  {
+    "file": "method_51.m",
+    "source_relative_path": "随机森林/matlab_split_210excel.m",
+    "original_sha256": "066b541e0777d5559c7703798eb7b05cc5ad7bdf22db39e3bb6416c52db28d8b",
+    "published_sha256": "c6630b8b5796d402cacfb873621f862a4a8926420155bb60faec912e28cd82e4",
+    "path_replacements": 2,
+    "provenance": "Historical research script; authorship not independently verified; exploratory archive, not evidence of methods used in the submitted island manuscript"
+  },
+  {
+    "file": "method_52.m",
+    "source_relative_path": "随机森林/matlab_split_42excel.m",
+    "original_sha256": "0a60485c69648bfada978efc0b8966ec0d127924d5c18263f6f7df414265a9ae",
+    "published_sha256": "9c2556a637fa1e9cd4e305edfb6d5ca8e3fdeb7a7eec7ccf962326de8189f34d",
+    "path_replacements": 4,
+    "provenance": "Historical research script; authorship not independently verified; exploratory archive, not evidence of methods used in the submitted island manuscript"
+  },
+  {
+    "file": "method_53.m",
+    "source_relative_path": "随机森林/new0708.m",
+    "original_sha256": "93e2abd3994836859488ff6f5520815b51914de7ef172f223e52577ac43d3424",
+    "published_sha256": "da70dde61739af8937ae05859dda32a13465ff3679ba388bd9dca97381e4d105",
+    "path_replacements": 14,
+    "provenance": "Historical research script; authorship not independently verified; exploratory archive, not evidence of methods used in the submitted island manuscript"
+  },
+  {
+    "file": "method_54.m",
+    "source_relative_path": "随机森林/suijisenlin.m",
+    "original_sha256": "43763bef4ec0e8d318c8a4a33183c5743ad0b8823d08daff2b0628cf39229c73",
+    "published_sha256": "9f8b04c6346e843cf817468112fefc03bfc4b97aacd26890036c3d4126c0c3f1",
+    "path_replacements": 11,
+    "provenance": "Historical research script; authorship not independently verified; exploratory archive, not evidence of methods used in the submitted island manuscript"
+  },
+  {
+    "file": "method_55.m",
+    "source_relative_path": "随机森林/suijisenlinyinian.m",
+    "original_sha256": "b242f7fb1f5bdcbf290580379f76a2b3c91115bca17229406ea23b6781681177",
+    "published_sha256": "0933e77fe81978c6fea993383a7b40685038c8c9b5f31785e8e9237809a74da3",
+    "path_replacements": 11,
+    "provenance": "Historical research script; authorship not independently verified; exploratory archive, not evidence of methods used in the submitted island manuscript"
+  }
+]

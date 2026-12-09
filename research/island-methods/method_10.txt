@@ -1,0 +1,33 @@
+% @author yinlichang3064@163.com
+[a,R]=geotiffread('data/LOCAL_PATH_01/');%先导入投影信息
+info=geotiffinfo('data/LOCAL_PATH_02/');
+[m,n]=size(a);
+cd=2020-2000+1;%时间跨度，根据需要自行修改
+datasum=zeros(m*n,cd)+NaN; 
+k=1;
+for year=2000:2020 %起始年份
+    filename=['data/LOCAL_PATH_03/',int2str(year),'.tif'];
+    data=importdata(filename);
+    data=reshape(data,m*n,1);
+    datasum(:,k)=data;
+    k=k+1;
+end
+result=zeros(m,n)+NaN;
+for i=1:size(datasum,1)
+    data=datasum(i,:);
+    if min(data)>0 %判断是否是有效值,我这里的有效值必须大于0
+        valuesum=[];
+        for k1=2:cd
+            for k2=1:(k1-1)
+                cz=data(k1)-data(k2);
+                jl=k1-k2;
+                value=cz./jl;
+                valuesum=[valuesum;value];
+            end
+        end
+        value=median(valuesum);
+        result(i)=value;
+    end
+end
+filename=['data/LOCAL_PATH_04/'];
+geotiffwrite(filename,result,R,'GeoKeyDirectoryTag',info.GeoTIFFTags.GeoKeyDirectoryTag)
