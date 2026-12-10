@@ -13,4 +13,4 @@
 #BSUB -eo shizhongxin%J.err
  
 cd data/LOCAL_PATH_01/
-matlab -nodesktop -nosplash -r "run ('shizhongxin.m'); exit;"
+matlab -nodesktop -nosplash -r "run ('raster_distance_to_centers_legacy.m'); exit;"
