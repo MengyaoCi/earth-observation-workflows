@@ -12,7 +12,7 @@
     "file": "evi_linear_trends_30_islands.m",
     "source_relative_path": "chatgpt/a30figuresandexcel_xianxinghuigui.m",
     "original_sha256": "e78f9daed80f08b6a748bc56839098b257208d8d44e12375f80c0f8e6cc939e3",
-    "published_sha256": "d5ea3372ea37fba327a5c7e2598cd3c44e60e9e24565a61e1c1ffaf5d7b81c0f",
+    "published_sha256": "6242029db2da26340fdc5f9d4ebe4d24cff942e3c3bf99fcdfa92e28790f27ca",
     "path_replacements": 1,
     "provenance": "AI-assisted folder (original label: chatgpt)",
     "previous_published_file": "method_02.m"
@@ -30,7 +30,7 @@
     "file": "evi_linear_trends_letter_named_islands.m",
     "source_relative_path": "chatgpt/figure1_30figures.m",
     "original_sha256": "32d8e845ce0fb4739cf1cf0e62df00bc83c80f75064783b9aefaf5670011e272",
-    "published_sha256": "443aaa7cb0342a6f9bb91a03562f43e56ecab4cbba0ce5e50f19f446f56d9768",
+    "published_sha256": "e66f0c588680184605037fab8c1a25d5e0c14139c050f0184cd34067d952a76e",
     "path_replacements": 1,
     "provenance": "AI-assisted folder (original label: chatgpt)",
     "previous_published_file": "method_04.m"
@@ -48,7 +48,7 @@
     "file": "plot_geodetector_two_period_interactions.R",
     "source_relative_path": "relitu.R",
     "original_sha256": "2ee67b0c6eb08960fcf7b4460d0935e9060a64ad4665514f7a8ba512d0b41759",
-    "published_sha256": "da7cba5a783151e723bbca0d32fea28cef23c866b8e7d4862f0ce70a37c3de14",
+    "published_sha256": "3af6edfc2ee53070a96adfd078cae323b3b4b885c131461fb5c3d9eb11f094e1",
     "path_replacements": 1,
     "provenance": "Historical research script; authorship not independently verified",
     "previous_published_file": "method_06.R"
@@ -57,7 +57,7 @@
     "file": "casa_monthly_annual_npp_fvc.m",
     "source_relative_path": "sen+mk/de.m",
     "original_sha256": "29f2de5bfda15b3d7f0fa3e36c59bc8441179faae5ad9041ba798b870c7991bb",
-    "published_sha256": "eaa473d0063c8cc776e6852292281cf9299ca97c1a5b2330479b387387a08f4f",
+    "published_sha256": "c339ab96e2bac97bca11d3d38388bfda536eafc2f85e798089f13e5c3408ff07",
     "path_replacements": 8,
     "provenance": "Shared source; preserve source author annotations; not claimed as sole-authored",
     "previous_published_file": "method_07.m"
@@ -66,7 +66,7 @@
     "file": "mask_sen_trend_by_mann_kendall_significance.txt",
     "source_relative_path": "sen+mk/zk_MK+sen.txt",
     "original_sha256": "e6d710d1ea4bd9dd3b23e038091d701f80852436974937411cf2ed5f8b43b748",
-    "published_sha256": "a657c3ed97cc12fdcbd484860de1023def762786cf3ea5ad54ab1a64a9f82ad9",
+    "published_sha256": "8b05b3bd3a9ecd38180ea95e89d467e0391f52606890fa0a7f2d732b3cb61b87",
     "path_replacements": 5,
     "provenance": "Shared source; preserve source author annotations; not claimed as sole-authored",
     "previous_published_file": "method_08.txt"
@@ -111,7 +111,7 @@
     "file": "piecewise_hai_eqi_quadratic_curves.R",
     "source_relative_path": "分段线性回归/分段曲线回归.R",
     "original_sha256": "14243ea13a9ece3058e3ae0002e3f1bd847305fd4fbfc974ebb8c8f4164e66ed",
-    "published_sha256": "96bc8d440f5f4bd05f2f817360ce693b51a59b926376e0ddf753858be3efcd05",
+    "published_sha256": "91c25ebaf9f126ff5bd4022ba5a556a2dae53463738f7253ddfd1c653741f1cc",
     "path_replacements": 1,
     "provenance": "Historical research script; authorship not independently verified",
     "previous_published_file": "method_13.R"
@@ -138,7 +138,7 @@
     "file": "geodetector_annual_analysis_legacy.R",
     "source_relative_path": "地理探测器/geodetector.R",
     "original_sha256": "3b52ba62a185e9e5bb7b7a31a144e85b8f82785df14cdcc3179e0a01279ce199",
-    "published_sha256": "4a2ce1908edcbee683e3d1e8761af6a5d50c7fac848f41ed606d28f7fac094fe",
+    "published_sha256": "3894c26526d8d48577f841bfe4a531c4b807e2235eea325c8246f25e1615bb22",
     "path_replacements": 2,
     "provenance": "Historical research script; authorship not independently verified",
     "previous_published_file": "method_16.R"
@@ -156,7 +156,7 @@
     "file": "geodetector_single_year_analysis_aug24.R",
     "source_relative_path": "地理探测器/geodetector8.24.R",
     "original_sha256": "5c03158150bee80d55eeadfb68563c09e0d2dde303e521fcd05e56c6b97c7625",
-    "published_sha256": "0d73954f72cf86aff7fc223bccac7484a5eb0a8596d4c186b933538f8a789395",
+    "published_sha256": "9d2b3f93d8505aceb10edd1115aa19c2e11de7906deef7ac0459b34adbc3c0c2",
     "path_replacements": 2,
     "provenance": "Historical research script; authorship not independently verified",
     "previous_published_file": "method_18.R"
@@ -165,7 +165,7 @@
     "file": "discretize_normalized_predictors_csv.m",
     "source_relative_path": "地理探测器/lisanhua_yiguiyihua.m",
     "original_sha256": "76330241e0578e41696469f7ad5917d297359d39db059e1dfced8a360d53b6a0",
-    "published_sha256": "6f83dc3d37d5db11eded43199b4c0a407071618fc4d84f8b7591da24164b6cbd",
+    "published_sha256": "38a29aacbe70eacbb8d637616448fffc73011474244e095b2f893fa01f6c6aae",
     "path_replacements": 2,
     "provenance": "Historical research script; authorship not independently verified",
     "previous_published_file": "method_19.m"
@@ -174,7 +174,7 @@
     "file": "raster_predictors_to_csv_2000.m",
     "source_relative_path": "地理探测器/matlab_split_210excel.m",
     "original_sha256": "20eb8743ea6b8414e6e762f93d038d012f921d8a1e8085303d28319c12027ff6",
-    "published_sha256": "10de82a352d2ef94da45d339d6e677faa14826a537983bed46d33971842ed591",
+    "published_sha256": "e3f82f86e810be185a396de16b12484c638f21a7307ee0cb055b68127c9e95f5",
     "path_replacements": 2,
     "provenance": "Historical research script; authorship not independently verified",
     "previous_published_file": "method_20.m"
@@ -183,7 +183,7 @@
     "file": "geodetector_pooled_csv_oct30.R",
     "source_relative_path": "地理探测器重新整理-最新/dilitanceqi_HAI-EQIguanxi1030.R",
     "original_sha256": "53192f97b1c3a1b5d4e69384a56e55115ec8acb7c52303ae8331c930c48702b3",
-    "published_sha256": "a6b1bb7f18718e92809bd61dcdd1f57c6d53f5346563cd138e60aeaaaa7272d7",
+    "published_sha256": "e6470db83c0f703bf4b4d1e1946ca7ff64cb93c099015d0a3cc3fbb594adaeb0",
     "path_replacements": 1,
     "provenance": "Historical research script; authorship not independently verified",
     "previous_published_file": "method_21.R"
@@ -201,7 +201,7 @@
     "file": "normalize_rasters_geodetector_inputs.m",
     "source_relative_path": "地理探测器重新整理-最新/guiyihua.m",
     "original_sha256": "3b89036d357f0897a2ba636d17e6466e9e49cb44e336fcb47424522a2ac67cd6",
-    "published_sha256": "0c49659552de6bed1e20df4cde13f030f8d89553d859d22a3a383c4e44be1780",
+    "published_sha256": "9ef65e0674840b2ad3a38850312e76c1fe71d96d6112b90bb5dbba99ee753866",
     "path_replacements": 2,
     "provenance": "Historical research script; authorship not independently verified",
     "previous_published_file": "method_23.m"
@@ -210,7 +210,7 @@
     "file": "discretize_normalized_predictors_with_area.m",
     "source_relative_path": "地理探测器重新整理-最新/lisanhua_yiguiyihuahou.m",
     "original_sha256": "1da9497060d4397f7cc96b0517f32616de3dfe55b8d7f517f0359c1dfe0a256a",
-    "published_sha256": "0ce710426cee25852afe3eeb8c5c73a69522926db21261d00f20bc6fde52c3ab",
+    "published_sha256": "02df792f616d22a3540673e5c135937500767adaa93276181d617ddbaaafc4e7",
     "path_replacements": 2,
     "provenance": "Historical research script; authorship not independently verified",
     "previous_published_file": "method_24.m"
@@ -237,7 +237,7 @@
     "file": "plot_geodetector_two_period_interactions_archive_copy.R",
     "source_relative_path": "地理探测器重新整理-最新/relitu2.R",
     "original_sha256": "2ee67b0c6eb08960fcf7b4460d0935e9060a64ad4665514f7a8ba512d0b41759",
-    "published_sha256": "da7cba5a783151e723bbca0d32fea28cef23c866b8e7d4862f0ce70a37c3de14",
+    "published_sha256": "3af6edfc2ee53070a96adfd078cae323b3b4b885c131461fb5c3d9eb11f094e1",
     "path_replacements": 1,
     "provenance": "Historical research script; authorship not independently verified",
     "previous_published_file": "method_27.R"
@@ -273,7 +273,7 @@
     "file": "inverse_minmax_normalize_rasters.m",
     "source_relative_path": "批量归一化tif/fanguiyihua.m",
     "original_sha256": "9b03204714532737200bc1a7cddf2ead9029fca9a78c2665df93f684d3627a0e",
-    "published_sha256": "9c468fcf1db0a326b2f4d7b48c5d66fb46c4775f8b35405c597c86e49bd321aa",
+    "published_sha256": "d030b6513173208653ec5463691c5ce74e6975bb37a9a9a689244805b06317d0",
     "path_replacements": 2,
     "provenance": "Historical research script; authorship not independently verified",
     "previous_published_file": "method_31.m"
@@ -282,7 +282,7 @@
     "file": "minmax_normalize_rasters.m",
     "source_relative_path": "批量归一化tif/guiyihua.m",
     "original_sha256": "73c624d3761a4ac83a4b45ee8b9af18db8e4a33c897f2224a9bdb1eb091c94bf",
-    "published_sha256": "3e61194492920e22fc211e1bd17196055c102fd2f0e24dad73a1c7870c5203c9",
+    "published_sha256": "c29ccebffa9756887ecf68aab36b959e8a7c5cd82e8da8f2e02acef6453ea4f1",
     "path_replacements": 2,
     "provenance": "Historical research script; authorship not independently verified",
     "previous_published_file": "method_32.m"
@@ -336,7 +336,7 @@
     "file": "raster_distance_to_centers_legacy.m",
     "source_relative_path": "计算各栅格到市中心的距离m/shizhongxin.m",
     "original_sha256": "b03bb99e7628d96861dc6ed439f271484f24732b05f7597057f0d2043164e2be",
-    "published_sha256": "8af0c95e6ace1f5e5bdab650d53fbbbfbb0f58ccfc81596ad91e2f41423db173",
+    "published_sha256": "427bc84ae6d5468d782d137328eef48d8bb182ce5da288f1eecbd35a2ecf6943",
     "path_replacements": 4,
     "provenance": "Historical research script; authorship not independently verified",
     "previous_published_file": "method_38.m"
@@ -345,7 +345,7 @@
     "file": "raster_distance_to_centers.m",
     "source_relative_path": "计算各栅格到市中心的距离m/shizhongxin2.m",
     "original_sha256": "a9d11d6c77a89164172746113d7f96812ebcc0c9d295150b2090de89a2b7244d",
-    "published_sha256": "d70f7e29bb9375d2b7be32f137baa38e1ae7194f485f83ce63a512809de89b93",
+    "published_sha256": "3c43be7a34ab017c5122412331d5c4387da62f627a4cb0e79b24a0a63072739c",
     "path_replacements": 4,
     "provenance": "Historical research script; authorship not independently verified",
     "previous_published_file": "method_39.m"
@@ -390,7 +390,7 @@
     "file": "bent_cable_hai_means_csv_export.r",
     "source_relative_path": "过程趋势/bent_cable_sml-csv.r",
     "original_sha256": "62e4b84d9a394576e1bb754d0710bffae8688ade9227c155a79cee071a5da5f6",
-    "published_sha256": "fcad641e30b41834474630a403ac46bffdd993e081efb678ff3113ad43c17ad0",
+    "published_sha256": "d44fb0f94d54e264e3d3617fa63f4f82920eb8f7dad573851b42b70a0692eb8b",
     "path_replacements": 1,
     "provenance": "Shared source; not claimed as sole-authored",
     "previous_published_file": "method_44.r"
@@ -417,7 +417,7 @@
     "file": "bent_cable_raster_classification_updated.r",
     "source_relative_path": "过程趋势/bent_cable_v1_new_.r",
     "original_sha256": "7b0104800b39b8d358859ebdb2e13518767db383e798d8c1ff8c4f6a384f73db",
-    "published_sha256": "f65d4faad3974271a0a4cb42a71a3a1c3536aff0e96a4c5192586fcc02690585",
+    "published_sha256": "29fe8edef166c2b48bcf4e635fa0c531b168055fb56ab18e81914de7c925fc07",
     "path_replacements": 4,
     "provenance": "Shared source; not claimed as sole-authored",
     "previous_published_file": "method_47.r"
@@ -426,7 +426,7 @@
     "file": "bent_cable_raster_classification_linux.r",
     "source_relative_path": "过程趋势/bent_cable_v1_new_linux.r",
     "original_sha256": "d2400b2c87c8569e5e16145410319fa33cc3cc71fbe40086029b8191a30dd43d",
-    "published_sha256": "36985a081427affb14dc6aa28caef7522b90bae3b6a0c28684d4eae02b513979",
+    "published_sha256": "fd37e5725a4e17401c69f9a0472ebec7718a76878c6c6cfd3854b3119548d9d1",
     "path_replacements": 3,
     "provenance": "Shared source; not claimed as sole-authored",
     "previous_published_file": "method_48.r"
@@ -453,7 +453,7 @@
     "file": "raster_predictors_to_csv_2000_2020.m",
     "source_relative_path": "随机森林/matlab_split_210excel.m",
     "original_sha256": "066b541e0777d5559c7703798eb7b05cc5ad7bdf22db39e3bb6416c52db28d8b",
-    "published_sha256": "c6630b8b5796d402cacfb873621f862a4a8926420155bb60faec912e28cd82e4",
+    "published_sha256": "d54324bdaad9ba991614a2ebd744c37b63c34e0aabf0c0904e3c09c2a285693d",
     "path_replacements": 2,
     "provenance": "Historical research script; authorship not independently verified; exploratory archive, not evidence of methods used in the submitted island manuscript",
     "previous_published_file": "method_51.m"
